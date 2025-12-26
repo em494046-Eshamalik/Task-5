@@ -1,0 +1,17 @@
+body{margin: 0px; padding:0px;}
+.main{width: 100%; overflow: hidden;}
+.about{width: 100%; overflow: hidden; padding-bottom: 5%;}
+.a1{width: 20%;  float: left;}
+.a2{width: 60%;  float: left;}
+.a3{width: 20%;  float: left;}
+.heading1{text-align: center; margin-top: 30%;}
+.heading2{  margin-left: 20%; margin-top: 10%; font-size: 70px;}
+.pic1{margin-top: 30%;}
+.line{ background-color: yellow;  position: relative; right: 100px; height: 3px; width: 400px; border: none;}
+.b1{width: 25%; float: left; color: white;} 
+.footer{width: 100%; overflow: hidden; background-color:#141414;}
+.heading3{color: white; font-size: 45px;}
+a{
+  color: white;
+  text-decoration: underline; 
+}
